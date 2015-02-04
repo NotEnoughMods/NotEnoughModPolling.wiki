@@ -1,0 +1,15 @@
+Here is what we can poll:
+* [Github Releases](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L373-L386)
+* [Curse](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L340-L371)
+* MinecraftForge Maven
+* [Jenkins](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L157-L177)
+* [ChickenBones Stuff](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L209-L218)
+* [AE](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L231-L250)
+* [AE2](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L251-L272)
+* [DropBox](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L274-L289)
+* [SpaceChase](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L300-L309)
+* [Lunatrius](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L311-L320)
+* [BigReactors](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L322-L339)
+* [BuildCraft](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L388-L399)
+* [AtomicStryker](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L388-L399)
+* [Html Pages](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L291-L298)
