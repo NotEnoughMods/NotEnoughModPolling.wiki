@@ -11,5 +11,5 @@ Here is what we can poll:
 * [Lunatrius](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L311-L320)
 * [BigReactors](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L322-L339)
 * [BuildCraft](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L388-L399)
-* [AtomicStryker](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L388-L399)
+* [AtomicStryker](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L401-L425)
 * [Html Pages](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L291-L298)
