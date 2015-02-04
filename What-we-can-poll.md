@@ -1,7 +1,8 @@
 Here is what we can poll:
 * [Github Releases](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L373-L386)
 * [Curse](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L340-L371)
-* [MinecraftForge File Server](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L168-L177)
+* [MinecraftForge File Server (old)](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L179-L207)
+* [MinecraftForge File Server (new)](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L168-L177)
 * [Jenkins](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L157-L166)
 * [ChickenBones Stuff](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L209-L218)
 * [AE](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L231-L250)
