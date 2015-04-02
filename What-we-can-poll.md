@@ -7,7 +7,7 @@ Here is what we can poll:
 * [ChickenBones Stuff](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L244-L253)
 * [AE](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L192-L201)
 * [AE2](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L286-L307)
-#####Edit AE2 Polling is now done through curse
+Edit AE2 Polling is now done through curse
 * [DropBox](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L309-L324)
 * [SpaceChase](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L335-L341)
 * [Lunatrius](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L343-L352)
