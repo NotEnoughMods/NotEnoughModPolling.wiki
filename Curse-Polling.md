@@ -9,7 +9,7 @@ Example: In the case of [Dark Menagerie](http://minecraft.curseforge.com/mc-mods
 ```json
     "DarkMenagerie": {
      "function": "CheckCurse",
-      "active": false,
+     "active": false,
      "curse": {
           "id": "224039",
           "name": "dark-menagerie",
