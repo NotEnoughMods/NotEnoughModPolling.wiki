@@ -15,4 +15,3 @@ Edit AE2 Polling is now done through curse
 * [BuildCraft](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L416-L427)
 * [AtomicStryker](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L482-L506)
 * [Html Pages](https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L298-L305)
-* [Github Releases] (https://github.com/SinZ163/NotEnoughMods/blob/master/NEMP/NEMP_Class.py#L380-L414)
