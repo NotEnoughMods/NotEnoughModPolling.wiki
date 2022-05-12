@@ -12,7 +12,6 @@ Example: In the case of [Dark Menagerie](http://minecraft.curseforge.com/mc-mods
      "active": false,
      "curse": {
           "id": "224039",
-          "name": "dark-menagerie",
           "regex": "Dark Menagerie (?P<version>.+)"
         }
      },
@@ -27,8 +26,6 @@ Now i will explain what that code block Represents.
 
 `"curse": {` starts the curse block.
 
-`"id": "224039"` tells the *CheckCurse* function the id of the mod.
-
-`"name": "dark-menagerie",` tells the *CheckCurse* function the name of the mod.
+`"id": "224039"` tells the *CheckCurse* function the id of the project.
 
 `"regex": "Dark Menagerie (?P<version>.+)"` tells the *CheckCurse* Function how to find the version, using a Regular Expression, or regex. <http://regex101.com/> is a good place to test these, as the site also runs on Python. **NOTE:** Unlike the other nemp parsers, *CheckCurse* will **always** be `?P<version>` as it uses the API to determine if its a version or dev.
